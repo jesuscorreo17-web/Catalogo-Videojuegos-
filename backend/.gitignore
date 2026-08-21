@@ -1,0 +1,4 @@
+node_modules/
+videojuegos.db
+server.log
+.env
